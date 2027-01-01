@@ -355,7 +355,7 @@ footer a { color: var(--text); }
   line-height: 1.4;
   cursor: pointer;
 }
-.lgpd-check input { margin-top: .2rem; flex-shrink: 0; }
+.lgpd-check input[type="checkbox"] { width: auto; margin-top: .2rem; flex-shrink: 0; }
 .lgpd-check span { min-width: 0; }
 
 .field-hint { font-weight: 400; font-size: .8rem; opacity: .6; }
