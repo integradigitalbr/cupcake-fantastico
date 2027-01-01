@@ -274,7 +274,6 @@ form {
   max-width: 36rem;
   margin: 0 auto;
   box-shadow: 0 8px 30px rgba(233,30,108,.12);
-  overflow: hidden;
 }
 
 form h3 {
@@ -355,11 +354,9 @@ footer a { color: var(--text); }
   font-size: .82rem;
   line-height: 1.4;
   cursor: pointer;
-  max-width: 100%;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
 }
 .lgpd-check input { margin-top: .2rem; flex-shrink: 0; }
+.lgpd-check span { min-width: 0; }
 
 .field-hint { font-weight: 400; font-size: .8rem; opacity: .6; }
 
