@@ -361,6 +361,12 @@ footer a { color: var(--text); }
 }
 .lgpd-check input { margin-top: .2rem; flex-shrink: 0; }
 
+.field-hint { font-weight: 400; font-size: .8rem; opacity: .6; }
+
+.js-hidden { opacity: 0; }
+.js-visible { animation: fadeUp .6s ease forwards; }
+@keyframes fadeUp { to { opacity: 1; } }
+
 /* Responsivo */
 @media (max-width: 768px) {
   .hero {

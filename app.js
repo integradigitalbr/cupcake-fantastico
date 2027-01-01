@@ -57,12 +57,12 @@ document.addEventListener('click', event => {
 // --- Scroll-triggered fade-in for sections ---
 if ('IntersectionObserver' in window) {
   const sections = document.querySelectorAll('main > section');
-  sections.forEach(s => s.style.opacity = '0');
+  sections.forEach(s => s.classList.add('js-hidden'));
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        entry.target.style.transition = 'opacity .6s ease';
-        entry.target.style.opacity = '1';
+        entry.target.classList.remove('js-hidden');
+        entry.target.classList.add('js-visible');
         observer.unobserve(entry.target);
       }
     });

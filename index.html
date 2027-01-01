@@ -114,18 +114,18 @@
   <!-- FORMULÁRIO -->
   <section id="formulario" class="fade-up">
     <h2>Inscreva-se gratuitamente</h2>
-    <form data-demo>
+    <form data-demo method="POST" action="#formulario">
       <h3>🧁 Acesso imediato ao curso</h3>
       <p class="form-subtitle">Preencha seus dados e receba o curso no seu e-mail.</p>
       <label for="nome">Seu nome</label>
       <input type="text" id="nome" name="nome" placeholder="Como quer ser chamado(a)?" required>
       <label for="email">Seu melhor e-mail</label>
       <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
-      <label for="whatsapp">WhatsApp</label>
+      <label for="whatsapp">WhatsApp <span class="field-hint">(para avisos e suporte sobre o curso)</span></label>
       <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000" required>
       <label class="lgpd-check">
         <input type="checkbox" name="lgpd" required>
-        Concordo com a <a href="#" target="_blank" rel="noopener">Política de Privacidade</a> e autorizo o uso dos meus dados para receber o curso.
+        <span>Concordo com a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e autorizo o uso dos meus dados para receber o curso.</span>
       </label>
       <button type="submit" class="cta">Quero aprender grátis</button>
       <small>Seus dados estão seguros. Não enviamos spam.</small>
@@ -161,13 +161,13 @@
 <footer>
   <div class="container">
     <p>&copy; 2026 Cup Cake Fantástico. Todos os direitos reservados.</p>
-    <p><a href="#">Política de Privacidade</a></p>
+    <p><a href="privacidade.html">Política de Privacidade</a></p>
   </div>
 </footer>
 
 <!-- LGPD Banner -->
 <div class="lgpd-banner" role="alert">
-  <p>Usamos cookies para melhorar sua experiência. <a href="#">Política de Privacidade</a>.</p>
+  <p>Usamos cookies para melhorar sua experiência. <a href="privacidade.html">Política de Privacidade</a>.</p>
   <button class="lgpd-btn-accept">Aceitar</button>
   <button class="lgpd-btn-reject">Recusar</button>
 </div>
